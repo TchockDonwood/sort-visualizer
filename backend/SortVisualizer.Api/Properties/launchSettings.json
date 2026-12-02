@@ -1,0 +1,6 @@
+{
+  "ConnectionStrings": {
+    "Postgres": "Host=localhost;Port=5432;Database=sortvisualizer;Username=postgres;Password=postgres"
+  },
+  "Logging": { "LogLevel": { "Default": "Information" } }
+}
